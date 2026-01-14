@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Laporan_Cadangan_Final" language="groovy" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="802" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="e3b0c442-98fc-11ee-b9d1-0242ac120002">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from cadangan]]>
+	</queryString>
+	<field name="kd_cad" class="java.lang.String"/>
+	<field name="nm_kpl" class="java.lang.String"/>
+	<field name="bulan" class="java.lang.String"/>
+	<field name="tahun" class="java.lang.String"/>
+	<field name="no_iup" class="java.lang.String"/>
+	<field name="laut" class="java.lang.String"/>
+	<field name="luas" class="java.lang.String"/>
+	<field name="ddh" class="java.lang.String"/>
+	<field name="idh" class="java.lang.String"/>
+	<field name="tdh" class="java.lang.String"/>
+	<field name="pdh" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="70" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="20" width="802" height="30" uuid="e3b0c79e-98fc-11ee-b9d1-0242ac120002"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="18" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LAPORAN DATA CADANGAN]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="30" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="60" height="30" uuid="e3b0c960-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[KD CAD]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="60" y="0" width="90" height="30" uuid="e3b0cadc-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[NM KPL]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="150" y="0" width="60" height="30" uuid="e3b0cc44-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[BULAN]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="210" y="0" width="60" height="30" uuid="e3b0cd98-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[TAHUN]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="270" y="0" width="90" height="30" uuid="e3b0cef6-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[NO IUP]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="360" y="0" width="80" height="30" uuid="e3b0d054-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[LAUT]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="440" y="0" width="70" height="30" uuid="e3b0d1b2-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[LUAS]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="510" y="0" width="73" height="30" uuid="e3b0d306-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[DDH]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="583" y="0" width="73" height="30" uuid="e3b0d464-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[IDH]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="656" y="0" width="73" height="30" uuid="e3b0d5cc-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[TDH]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="729" y="0" width="73" height="30" uuid="e3b0d73e-98fc-11ee-b9d1-0242ac120002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font size="9" isBold="true"/></textElement>
+				<text><![CDATA[PDH]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField><reportElement x="0" y="0" width="60" height="20" uuid="e3b0d91e-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{kd_cad}]]></textFieldExpression></textField>
+			<textField><reportElement x="60" y="0" width="90" height="20" uuid="e3b0daae-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{nm_kpl}]]></textFieldExpression></textField>
+			<textField><reportElement x="150" y="0" width="60" height="20" uuid="e3b0dc20-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{bulan}]]></textFieldExpression></textField>
+			<textField><reportElement x="210" y="0" width="60" height="20" uuid="e3b0dd92-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{tahun}]]></textFieldExpression></textField>
+			<textField><reportElement x="270" y="0" width="90" height="20" uuid="e3b0df0e-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{no_iup}]]></textFieldExpression></textField>
+			<textField><reportElement x="360" y="0" width="80" height="20" uuid="e3b0e080-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{laut}]]></textFieldExpression></textField>
+			<textField><reportElement x="440" y="0" width="70" height="20" uuid="e3b0e1f2-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{luas}]]></textFieldExpression></textField>
+			<textField><reportElement x="510" y="0" width="73" height="20" uuid="e3b0e364-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{ddh}]]></textFieldExpression></textField>
+			<textField><reportElement x="583" y="0" width="73" height="20" uuid="e3b0e4e6-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{idh}]]></textFieldExpression></textField>
+			<textField><reportElement x="656" y="0" width="73" height="20" uuid="e3b0e66c-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{tdh}]]></textFieldExpression></textField>
+			<textField><reportElement x="729" y="0" width="73" height="20" uuid="e3b0e7f2-98fc-11ee-b9d1-0242ac120002"/><box leftPadding="3"><pen lineWidth="1.0"/></box><textElement verticalAlignment="Middle"><font size="9"/></textElement><textFieldExpression><![CDATA[$F{pdh}]]></textFieldExpression></textField>
+		</band>
+	</detail>
+	<summary>
+		<band height="120" splitType="Stretch">
+			<staticText>
+				<reportElement x="600" y="30" width="180" height="20" uuid="e3b0e98c-98fc-11ee-b9d1-0242ac120002"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[Pimpinan / Petugas,]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="600" y="90" width="180" height="20" uuid="e3b0eb26-98fc-11ee-b9d1-0242ac120002"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[( ......................................... )]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>

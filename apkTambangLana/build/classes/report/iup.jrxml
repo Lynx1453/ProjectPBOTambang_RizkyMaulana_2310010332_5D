@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Laporan_IUP" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="07123456-789a-bcde-f012-3456789abcde">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[select * from iup]]>
+	</queryString>
+	<field name="no_iup" class="java.lang.String"/>
+	<field name="lokasi" class="java.lang.String"/>
+	<field name="no_sk" class="java.lang.String"/>
+	<field name="tgl_berlaku" class="java.lang.String"/>
+	<field name="no_sert" class="java.lang.String"/>
+	<field name="ket" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="70" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="20" width="555" height="30" uuid="550e8400-e29b-41d4-a716-446655440000"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font size="16" isBold="true"/>
+				</textElement>
+				<text><![CDATA[LAPORAN DAFTAR IUP]]></text>
+			</staticText>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="30" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="80" height="30" uuid="550e8400-e29b-41d4-a716-446655440001"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true"/></textElement>
+				<text><![CDATA[NO IUP]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="80" y="0" width="100" height="30" uuid="550e8400-e29b-41d4-a716-446655440002"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true"/></textElement>
+				<text><![CDATA[LOKASI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="180" y="0" width="90" height="30" uuid="550e8400-e29b-41d4-a716-446655440003"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true"/></textElement>
+				<text><![CDATA[NO SK]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="270" y="0" width="95" height="30" uuid="550e8400-e29b-41d4-a716-446655440004"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true"/></textElement>
+				<text><![CDATA[TGL BERLAKU]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="365" y="0" width="90" height="30" uuid="550e8400-e29b-41d4-a716-446655440005"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true"/></textElement>
+				<text><![CDATA[NO SERT]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="455" y="0" width="100" height="30" uuid="550e8400-e29b-41d4-a716-446655440006"/>
+				<box><pen lineWidth="1.0"/></box>
+				<textElement textAlignment="Center" verticalAlignment="Middle"><font isBold="true"/></textElement>
+				<text><![CDATA[KET]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="80" height="20" uuid="550e8400-e29b-41d4-a716-446655440007"/>
+				<box leftPadding="5"><pen lineWidth="1.0"/></box>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{no_iup}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="80" y="0" width="100" height="20" uuid="550e8400-e29b-41d4-a716-446655440008"/>
+				<box leftPadding="5"><pen lineWidth="1.0"/></box>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{lokasi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="180" y="0" width="90" height="20" uuid="550e8400-e29b-41d4-a716-446655440009"/>
+				<box leftPadding="5"><pen lineWidth="1.0"/></box>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{no_sk}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="270" y="0" width="95" height="20" uuid="550e8400-e29b-41d4-a716-446655440010"/>
+				<box leftPadding="5"><pen lineWidth="1.0"/></box>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{tgl_berlaku}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="365" y="0" width="90" height="20" uuid="550e8400-e29b-41d4-a716-446655440011"/>
+				<box leftPadding="5"><pen lineWidth="1.0"/></box>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{no_sert}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="455" y="0" width="100" height="20" uuid="550e8400-e29b-41d4-a716-446655440012"/>
+				<box leftPadding="5"><pen lineWidth="1.0"/></box>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{ket}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<summary>
+		<band height="120" splitType="Stretch">
+			<staticText>
+				<reportElement x="360" y="30" width="180" height="20" uuid="550e8400-e29b-41d4-a716-446655440013"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[Pimpinan / Petugas,]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="360" y="90" width="180" height="20" uuid="550e8400-e29b-41d4-a716-446655440014"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<text><![CDATA[( ......................................... )]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>
